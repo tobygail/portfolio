@@ -1,0 +1,529 @@
+<html lang="en" class="scroll-smooth"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armoury Product Design Case Study</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <style>
+        /* =============================================
+           SPACING CONTROLS — edit these to adjust gaps
+           between sections on the page.
+           ============================================= */
+        :root {
+            --section-gap-mobile: 96px;   /* gap between sections on phone */
+            --section-gap-desktop: 128px; /* gap between sections on desktop */
+        }
+
+        main.sections {
+            display: flex;
+            flex-direction: column;
+            gap: var(--section-gap-mobile);
+        }
+
+        @media (min-width: 1024px) {
+            main.sections {
+                gap: var(--section-gap-desktop);
+            }
+        }
+        /* ============================================= */
+
+        @font-face {
+            font-family: 'Cooper Light BT';
+            src: url('Cooper Light BT.ttf') format('truetype');
+            font-weight: 300;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Neue Montreal';
+            src: url('NeueMontreal-Regular.otf') format('opentype');
+            font-weight: 400;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Neue Montreal';
+            src: url('NeueMontreal-Medium.otf') format('opentype');
+            font-weight: 500;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Neue Montreal';
+            src: url('NeueMontreal-Bold.otf') format('opentype');
+            font-weight: 700;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Neue Montreal';
+            src: url('NeueMontreal-Italic.otf') format('opentype');
+            font-weight: 400;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-neutral-900 antialiased selection:bg-neutral-200 min-h-screen flex flex-col">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-zinc-100/80 backdrop-blur-md border-b border-zinc-100/60">
+        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-medium tracking-tighter hover:opacity-70 transition-opacity text-zinc-60">
+                t.
+            </a>
+            <div class="flex items-center gap-12 text-sm font-medium text-zinc-900">
+                <a href="#" class="text-zinc-900 hover:text-zinc-50 transition-colors">Home</a>
+            </div>
+            <a href="https://www.linkedin.com/in/tobygail/" class="inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium bg-zinc-900 text-white rounded-lg hover:bg-white transition-colors active:scale-95">
+                Let's talk
+            </a>
+        </div>
+    </nav>
+
+    <div class="max-w-[90rem] mx-auto w-full px-[64px] lg:pr-6 py-16 flex flex-col lg:flex-row gap-16 lg:gap-24 relative">
+
+        <!-- Sidebar Navigation (20%) — right side -->
+        <aside class="hidden lg:block lg:w-[20%] shrink-0 lg:order-last">
+            <div class="sticky top-32 mr-auto w-fit">
+                <h5 class="text-[10px] uppercase tracking-widest text-neutral-400 mb-3 px-3" style="font-family: 'Neue Montreal', sans-serif;">Case Study</h5>
+
+                <!-- Navigation List floating -->
+                <nav class="bg-white border border-neutral-100 rounded-xl shadow-sm p-2 flex flex-col text-xs" style="font-family: 'Neue Montreal', sans-serif;">
+                    <a href="#hero" class="py-2 px-3 text-neutral-400 hover:text-neutral-900 rounded-lg hover:bg-neutral-50 transition-colors">Overview</a>
+                    <a href="#context" class="py-2 px-3 text-neutral-900 bg-neutral-50 rounded-lg transition-colors">01 Context</a>
+                    <a href="#diagnosing" class="py-2 px-3 text-neutral-400 hover:text-neutral-900 rounded-lg hover:bg-neutral-50 transition-colors">02 Diagnosing</a>
+                    <a href="#prioritising" class="py-2 px-3 text-neutral-400 hover:text-neutral-900 rounded-lg hover:bg-neutral-50 transition-colors">03 Prioritising</a>
+                    <a href="#methodology" class="py-2 px-3 text-neutral-400 hover:text-neutral-900 rounded-lg hover:bg-neutral-50 transition-colors">04 Methodology</a>
+                    <a href="#test-1" class="py-2 px-3 text-neutral-400 hover:text-neutral-900 rounded-lg hover:bg-neutral-50 transition-colors">Test 1</a>
+                    <a href="#pain-points" class="py-2 px-3 text-neutral-400 hover:text-neutral-900 rounded-lg hover:bg-neutral-50 transition-colors">Pain points</a>
+                    <a href="#test-2" class="py-2 px-3 text-neutral-400 hover:text-neutral-900 rounded-lg hover:bg-neutral-50 transition-colors">Test 2</a>
+                    <a href="#solutions" class="py-2 px-3 text-neutral-400 hover:text-neutral-900 rounded-lg hover:bg-neutral-50 transition-colors">Solutions</a>
+                    <a href="#bringing-along" class="py-2 px-3 text-neutral-400 hover:text-neutral-900 rounded-lg hover:bg-neutral-50 transition-colors">07 Bringing along</a>
+                </nav>
+            </div>
+        </aside>
+
+        <!-- Main Content (80%) -->
+        <main class="sections w-full lg:w-[60%] pb-24">
+            
+            <!-- Hero & Impact Section -->
+            <header id="hero" class="w-full">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-neutral-100 text-neutral-600 text-xs font-medium mb-8" style="font-family: 'Neue Montreal', sans-serif;">
+                    <iconify-icon icon="solar:case-minimalistic-linear" width="16"></iconify-icon>
+                    Case Study
+                </div>
+                
+                <h1 class="text-4xl md:text-5xl font-medium tracking-tight mb-6 leading-tight text-neutral-950" style="font-family: 'Cooper Light BT', serif;">
+                    Helping firefighters and nurses focus
+on saving lives
+                </h1>
+                <p class="text-lg text-neutral-500 leading-relaxed max-w-2xl" style="font-family: 'Neue Montreal', sans-serif;">
+                    Redesigning an internal operations hub to reduce cognitive load and accelerate task completion for cross-functional teams.
+                </p>
+
+                <!-- 1. Impact -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 py-8 border-y border-neutral-100 mt-16 w-full">
+                    <div>
+                        <h3 class="text-xs text-neutral-400 uppercase tracking-widest mb-2" style="font-family: 'Neue Montreal', sans-serif;">Efficiency</h3>
+                        <p class="text-3xl tracking-tight text-neutral-900" style="font-family: 'Cooper Light BT', serif;">-28.58%</p>
+                        <p class="text-xs text-neutral-500 mt-1" style="font-family: 'Neue Montreal', sans-serif;">Reduced task completion speed</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xs text-neutral-400 uppercase tracking-widest mb-2" style="font-family: 'Neue Montreal', sans-serif;">User satisfaction</h3>
+                        <p class="text-3xl tracking-tight text-neutral-900" style="font-family: 'Cooper Light BT', serif;">4.3/5</p>
+                        <p class="text-xs text-neutral-500 mt-1" style="font-family: 'Neue Montreal', sans-serif;">Increased from 3.4 to 4.3</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xs text-neutral-400 uppercase tracking-widest mb-2" style="font-family: 'Neue Montreal', sans-serif;">Feature adoption</h3>
+                        <p class="text-3xl tracking-tight text-neutral-900" style="font-family: 'Cooper Light BT', serif;">68%</p>
+                        <p class="text-xs text-neutral-500 mt-1" style="font-family: 'Neue Montreal', sans-serif;">Reminders closure rate increased by 68%</p>
+                    </div>
+                    <div>
+                        <h3 class="text-xs text-neutral-400 uppercase tracking-widest mb-2" style="font-family: 'Neue Montreal', sans-serif;">Feature adoption</h3>
+                        <p class="text-3xl tracking-tight text-neutral-900" style="font-family: 'Cooper Light BT', serif;">153%</p>
+                        <p class="text-xs text-neutral-500 mt-1" style="font-family: 'Neue Montreal', sans-serif;">Issues closure rate increased by 153%</p>
+                    </div>
+                </div>
+            </header>
+
+            <!-- 2. Context -->
+            <section id="context" class="w-full">
+                <h2 class="text-2xl font-medium tracking-tight mb-6 text-neutral-900 flex items-center gap-3" style="font-family: 'Cooper Light BT', serif;">
+                    <span class="text-neutral-300 text-lg">01</span> Context
+                </h2>
+                
+                <div class="max-w-none mb-10">
+                    <p class="text-base leading-relaxed text-neutral-600" style="font-family: 'Neue Montreal', sans-serif;">
+                        Firefighters and nurses conduct checks, at the start of every shift.<br><br>
+                        They check each equipment, 1 by 1, to ensure it's working. They use this product called Armoury, to fill in that checklist.<br><br>
+                        All to ensure they can save you and your loved ones' lives, during emergencies.
+                    </p>
+                </div>
+
+                <!-- Context Images Row -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 w-[70%] mx-auto sm:w-full sm:mx-0 gap-4">
+                    <div class="border border-neutral-200 rounded-2xl overflow-hidden">
+                        <img src="armourycasestudy-image1.png" alt="Firefighters checking equipment in the firetruck" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 ease-in-out">
+                    </div>
+                    <div class="border border-neutral-200 rounded-2xl overflow-hidden">
+                        <img src="armourycasestudy-image2.png" alt="Nurses ensuring medical equipment are sterile and functional" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 ease-in-out">
+                    </div>
+                    <div class="border border-neutral-200 rounded-2xl overflow-hidden">
+                        <img src="armourycasestudy-image3.png" alt="Firefighter using Armoury to fill in checklists" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 ease-in-out">
+                    </div>
+                </div>
+            </section>
+
+            <!-- 02. Diagnosing -->
+            <section id="diagnosing" class="w-full">
+                <h2 class="text-2xl font-medium tracking-tight mb-6 text-neutral-900 flex items-center gap-3" style="font-family: 'Cooper Light BT', serif;">
+                    <span class="text-neutral-300 text-lg">02</span> Diagnosing the root cause behind a low satisfaction score
+                </h2>
+
+                <div class="max-w-none mb-10">
+                    <p class="text-base leading-relaxed text-neutral-600" style="font-family: 'Neue Montreal', sans-serif;">
+                        Upon joining the product, Armoury's satisfaction score was low, and task time was high. Issues and Reminders features were not being used.<br><br>
+                        I helped my Product Manager to understand why.
+                    </p>
+                </div>
+
+                <!-- Satisfaction Score Card -->
+                <div class="w-full rounded-2xl overflow-hidden mb-10">
+                    <img src="Frame 48097986.png" alt="Q: How satisfied are you with the overall platform experience? 3.4 out of 5" class="w-full h-auto object-cover">
+                </div>
+
+                <div class="max-w-none mb-10">
+                    <p class="text-base leading-relaxed text-neutral-600" style="font-family: 'Neue Montreal', sans-serif;">
+                        I scoured through our survey — tagged each piece of written feedback to create thematic categories.
+                    </p>
+                </div>
+
+                <!-- Waffle Chart -->
+                <div class="w-full rounded-2xl overflow-hidden border border-neutral-100">
+                    <img src="Frame 48097987.png" alt="Feedback themes waffle chart showing categories and counts" class="w-full h-auto object-cover">
+                </div>
+            </section>
+
+            <!-- 03. Prioritising -->
+            <section id="prioritising" class="w-full">
+                <h2 class="text-2xl font-medium tracking-tight mb-6 text-neutral-900 flex items-center gap-3" style="font-family: 'Cooper Light BT', serif;">
+                    <span class="text-neutral-300 text-lg">03</span> Prioritising and wearing the PM hat: Gathering data on impact, writing out our bets…
+                </h2>
+
+                <div class="max-w-none mb-8">
+                    <p class="text-base leading-relaxed text-neutral-600 mb-4" style="font-family: 'Neue Montreal', sans-serif;">
+                        Being in a small start-up team, meant that a designer takes on a Product Manager's tasks sometimes.
+                    </p>
+                    <p class="text-base leading-relaxed text-neutral-600 mb-4" style="font-family: 'Neue Montreal', sans-serif;">
+                        Then, I sorted these themes into backlog tasks.
+                    </p>
+                    <p class="text-base leading-relaxed text-neutral-600 mb-2" style="font-family: 'Neue Montreal', sans-serif;">
+                        I collated the following to create P1, P2 and P3 tasks:
+                    </p>
+                    <ol class="list-decimal list-inside text-base leading-relaxed text-neutral-600 space-y-1 pl-1" style="font-family: 'Neue Montreal', sans-serif;">
+                        <li>Design Objective</li>
+                        <li>Data &amp; Impact Sizing</li>
+                        <li>The Bet / Metric we want to move</li>
+                    </ol>
+                </div>
+
+                <!-- Two images side by side, stack on mobile -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
+                    <div class="rounded-2xl overflow-hidden border border-neutral-100">
+                        <img src="Frame 48097988.png" alt="Breaking down the KRs into design tasks — Data and Impact sizing" class="w-full h-auto object-cover">
+                    </div>
+                    <div class="rounded-2xl overflow-hidden border border-neutral-100">
+                        <img src="Frame 48097989.png" alt="Breaking down the KRs into design tasks — Bet and Priority" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+            </section>
+
+            <!-- 04. Selecting methodology -->
+            <section id="methodology" class="w-full">
+                <h2 class="text-2xl font-medium tracking-tight mb-6 text-neutral-900 flex items-center gap-3" style="font-family: 'Cooper Light BT', serif;">
+                    <span class="text-neutral-300 text-lg">04</span> Selecting methodology based on product maturity
+                </h2>
+
+                <div class="max-w-none mb-10">
+                    <p class="text-base leading-relaxed text-neutral-600 mb-4" style="font-family: 'Neue Montreal', sans-serif;">
+                        I validated the designs two-fold, with both Quantitative and Qualitative research:
+                    </p>
+                    <ol class="list-decimal list-inside text-base leading-relaxed text-neutral-600 space-y-1 pl-1" style="font-family: 'Neue Montreal', sans-serif;">
+                        <li>Target of n=100 Remote Usability Tests (Quant) +</li>
+                        <li>Trials &amp; 1:1 UTs (Qual)</li>
+                    </ol>
+                </div>
+
+                <!-- 0 to 1 → 1 to 10 diagram -->
+                <div class="w-full rounded-2xl overflow-hidden border border-neutral-100 mb-10">
+                    <img src="Frame 48097990.png" alt="Moving from 0 to 1 stage to 1 to 10 stage, supporting multiple public hospitals on top of the entire SCDF" class="w-full h-auto object-cover">
+                </div>
+
+                <div class="max-w-none mb-10">
+                    <p class="text-base leading-relaxed text-neutral-600 mb-4" style="font-family: 'Neue Montreal', sans-serif;">
+                        There were also multiple design objectives to be met. To ensure we validate each one of these robustly, I split our enhancements into 2 separate tests.
+                    </p>
+                    <p class="text-base leading-relaxed text-neutral-600" style="font-family: 'Neue Montreal', sans-serif;">
+                        Each test has its own set of variables.
+                    </p>
+                </div>
+
+                <!-- Test 1 / Test 2 diagram -->
+                <div class="w-full rounded-2xl overflow-hidden border border-neutral-100">
+                    <img src="Frame 48097991.png" alt="Split into two separate but concurrent tests — Test 1 testing Variable 1, Test 2 testing Variable 2" class="w-full h-auto object-cover">
+                </div>
+            </section>
+
+            <!-- Test 1 -->
+            <section id="test-1" class="w-full">
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-8 text-neutral-900 leading-tight" style="font-family: 'Cooper Light BT', serif;">
+                    Test 1
+                </h2>
+
+                <!-- HMW question — large, with section number -->
+                <div class="mb-12">
+                    <p class="text-3xl md:text-4xl lg:text-5xl leading-tight text-neutral-900 flex gap-4" style="font-family: 'Cooper Light BT', serif;">
+                        <span class="text-neutral-300 text-2xl md:text-3xl shrink-0 mt-1">05</span>
+                        <span>How might we help frontliners <span style="color: #2DD4BF;">zoom in</span> on <span style="color: #2DD4BF;">items with issues quickly</span>, and create <span style="color: #2DD4BF;">better information scannability</span>,<br><br>so that they can <span style="color: #2DD4BF;">complete their checks as quickly as possible</span>?</span>
+                    </p>
+                </div>
+
+                <!-- User Needs — 2 columns on md+, stacked on mobile -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-12">
+                    <!-- User Need 1 -->
+                    <div>
+                        <h3 class="text-xl font-medium tracking-tight text-neutral-900 mb-4" style="font-family: 'Cooper Light BT', serif;">User Need 1</h3>
+                        <p class="text-base leading-relaxed text-neutral-600 mb-6" style="font-family: 'Neue Montreal', sans-serif;">
+                            Firefighters and nurses need to focus <span style="color: #2DD4BF;">only</span> on the <span style="color: #2DD4BF;">equipments with issues</span>, rather than look through all the equipment 1 by 1.
+                        </p>
+                        <div class="space-y-4">
+                            <figure class="border border-neutral-200 rounded-2xl p-5 flex gap-4">
+                                <div class="w-0.5 bg-neutral-300 rounded-full shrink-0"></div>
+                                <div>
+                                    <blockquote class="text-base leading-snug text-neutral-900 mb-3" style="font-family: 'Cooper Light BT', serif;">
+                                        "As we are quite familiar with the equipment, can fasten the checking time?"
+                                    </blockquote>
+                                    <figcaption class="text-xs text-neutral-400" style="font-family: 'Neue Montreal', sans-serif;">Firefighter</figcaption>
+                                </div>
+                            </figure>
+                            <figure class="border border-neutral-200 rounded-2xl p-5 flex gap-4">
+                                <div class="w-0.5 bg-neutral-300 rounded-full shrink-0"></div>
+                                <div>
+                                    <blockquote class="text-base leading-snug text-neutral-900 mb-3" style="font-family: 'Cooper Light BT', serif;">
+                                        "The "issue" part of the checking can be more straight forward."
+                                    </blockquote>
+                                    <figcaption class="text-xs text-neutral-400" style="font-family: 'Neue Montreal', sans-serif;">Firefighter</figcaption>
+                                </div>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <!-- User Need 2 -->
+                    <div>
+                        <h3 class="text-xl font-medium tracking-tight text-neutral-900 mb-4" style="font-family: 'Cooper Light BT', serif;">User Need 2</h3>
+                        <p class="text-base leading-relaxed text-neutral-600 mb-6" style="font-family: 'Neue Montreal', sans-serif;">
+                            Their main ask is to "fasten the checking time", as they want to complete their checks quickly and go back to saving lives.
+                        </p>
+                        <div class="space-y-4">
+                            <figure class="border border-neutral-200 rounded-2xl p-5 flex gap-4">
+                                <div class="w-0.5 bg-neutral-300 rounded-full shrink-0"></div>
+                                <div>
+                                    <blockquote class="text-base leading-snug text-neutral-900 mb-3" style="font-family: 'Cooper Light BT', serif;">
+                                        "Simplify it and only show the things that have issues"
+                                    </blockquote>
+                                    <figcaption class="text-xs text-neutral-400" style="font-family: 'Neue Montreal', sans-serif;">Emergency Medical Technician</figcaption>
+                                </div>
+                            </figure>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Pain points -->
+            <section id="pain-points" class="w-full">
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-10 text-neutral-900" style="font-family: 'Cooper Light BT', serif;">
+                    Pain points
+                </h2>
+
+                <div class="flex flex-col gap-6">
+                    <div class="w-full rounded-2xl overflow-hidden border border-neutral-100">
+                        <img src="Frame 48097997.png" alt="Pain point 1: Low visibility of Issues — the issues should appear upfront in the first layer of information" class="w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full rounded-2xl overflow-hidden border border-neutral-100">
+                        <img src="Frame 48097998.png" alt="Pain point 2: High friction — it takes up to 3 clicks to view the details of an Issue" class="w-full h-auto object-cover">
+                    </div>
+                    <div class="w-full rounded-2xl overflow-hidden border border-neutral-100">
+                        <img src="Frame 48097999.png" alt="Pain point 3: Lack of informational hierarchy creates more cognitive load, and buttons are too big causing misclicks" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Test 2 -->
+            <section id="test-2" class="w-full">
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-8 text-neutral-900 leading-tight" style="font-family: 'Cooper Light BT', serif;">
+                    Test 2
+                </h2>
+
+                <!-- HMW question — large, with section number -->
+                <div class="mb-12">
+                    <p class="text-3xl md:text-4xl lg:text-5xl leading-tight text-neutral-900 flex gap-4" style="font-family: 'Cooper Light BT', serif;">
+                        <span class="text-neutral-300 text-2xl md:text-3xl shrink-0 mt-1">06</span>
+                        <span>How might we make it easier to <span style="color: #2DD4BF;">navigate and stay oriented</span> in the checklist,<br><br>so they can easily <span style="color: #2DD4BF;">locate items without feeling lost or fatigued</span>?</span>
+                    </p>
+                </div>
+
+                <!-- User Need 1 -->
+                <div class="mb-10">
+                    <h3 class="text-xl font-medium tracking-tight text-neutral-900 mb-4" style="font-family: 'Cooper Light BT', serif;">User Need 1</h3>
+                    <p class="text-base leading-relaxed text-neutral-600 mb-6" style="font-family: 'Neue Montreal', sans-serif;">
+                        Being busy people, frontliners want to navigate and find sections and items quickly.
+                    </p>
+                    <div class="space-y-4">
+                        <figure class="border border-neutral-200 rounded-2xl p-5 flex gap-4">
+                            <div class="w-0.5 bg-neutral-300 rounded-full shrink-0"></div>
+                            <div>
+                                <blockquote class="text-base leading-snug text-neutral-900 mb-3" style="font-family: 'Cooper Light BT', serif;">
+                                    "(Troublesome) having to go back and forth between pages"
+                                </blockquote>
+                                <figcaption class="text-xs text-neutral-400" style="font-family: 'Neue Montreal', sans-serif;">Section Commander</figcaption>
+                            </div>
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Pain point image -->
+                <div class="w-full rounded-2xl overflow-hidden border border-neutral-100">
+                    <img src="Frame 48098011.png" alt="Pain point: Too many unnecessary clicks to navigate between pages" class="w-full h-auto object-cover">
+                </div>
+            </section>
+
+            <!-- Solutions -->
+            <section id="solutions" class="w-full">
+                <h2 class="text-4xl md:text-5xl font-medium tracking-tight mb-8 text-neutral-900 leading-tight" style="font-family: 'Cooper Light BT', serif;">
+                    Solutions
+                </h2>
+
+                <!-- Outcome statement -->
+                <div class="mb-10">
+                    <p class="text-2xl md:text-3xl leading-snug text-neutral-900 flex gap-4" style="font-family: 'Cooper Light BT', serif;">
+                        <span class="text-neutral-300 text-xl md:text-2xl shrink-0 mt-1">07</span>
+                        <span>We achieved a <strong>73%↓</strong> reduction in task time, with only <strong>6.8 seconds</strong> to complete the task with the enhanced designs.</span>
+                    </p>
+                </div>
+
+                <!-- Cleaner hotspots image -->
+                <div class="w-full rounded-2xl overflow-hidden border border-neutral-100 mb-6">
+                    <img src="Frame 48098004.png" alt="Cleaner hotspots — Original designs vs Enhanced designs heatmap comparison" class="w-full h-auto object-cover">
+                </div>
+
+                <!-- Reduced from 3 clicks image -->
+                <div class="w-full rounded-2xl overflow-hidden border border-neutral-100 mb-6">
+                    <img src="Frame 48098006.png" alt="Reduced from 3 clicks to no clicks — surfaced key information on the upmost level" class="w-full h-auto object-cover">
+                </div>
+
+                <!-- Two quotes side by side, stack on mobile -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
+                    <figure class="border border-neutral-200 rounded-2xl p-5 flex gap-4">
+                        <div class="w-0.5 bg-neutral-300 rounded-full shrink-0"></div>
+                        <div>
+                            <blockquote class="text-base leading-snug text-neutral-900 mb-3" style="font-family: 'Cooper Light BT', serif;">
+                                "Ability to set reminders and report issues more easily."
+                            </blockquote>
+                            <figcaption class="text-xs text-neutral-400" style="font-family: 'Neue Montreal', sans-serif;">EMT</figcaption>
+                        </div>
+                    </figure>
+                    <figure class="border border-neutral-200 rounded-2xl p-5 flex gap-4">
+                        <div class="w-0.5 bg-neutral-300 rounded-full shrink-0"></div>
+                        <div>
+                            <blockquote class="text-base leading-snug text-neutral-900 mb-3" style="font-family: 'Cooper Light BT', serif;">
+                                "As a logs rota, this is very useful."
+                            </blockquote>
+                            <figcaption class="text-xs text-neutral-400" style="font-family: 'Neue Montreal', sans-serif;">Firefighter</figcaption>
+                        </div>
+                    </figure>
+                </div>
+
+                <!-- Satisfaction score text -->
+                <p class="text-base leading-relaxed text-neutral-600 mb-6" style="font-family: 'Neue Montreal', sans-serif;">
+                    Our satisfaction score increased to 4.3/5 during usability tests and pilots, and stayed at a stable 4/5 after the initial trials and pilots.
+                </p>
+
+                <!-- 4.3/5 black card -->
+                <div class="w-full rounded-2xl overflow-hidden mb-6">
+                    <img src="Frame 48097986 copy.png" alt="Q: How satisfied are you with the overall platform experience? 4.3 out of 5" class="w-full h-auto object-cover">
+                </div>
+
+                <!-- Quotes + heatmap -->
+                <div class="w-full rounded-2xl overflow-hidden border border-neutral-100 mb-6">
+                    <img src="Frame 48098005.png" alt="User quotes: Better than old Armoury, Good easy to refer to, It has an overview of all critical info" class="w-full h-auto object-cover">
+                </div>
+
+                <!-- App screenshot + quotes -->
+                <div class="w-full rounded-2xl overflow-hidden border border-neutral-100">
+                    <img src="Frame 48098014.png" alt="Makes moving around the different lockers/cabins faster and more efficient" class="w-full h-auto object-cover">
+                </div>
+            </section>
+
+            <!-- 07. Bringing Product and Engineering along the journey -->
+            <section id="bringing-along" class="w-full">
+                <h2 class="text-2xl font-medium tracking-tight mb-6 text-neutral-900 flex items-center gap-3" style="font-family: 'Cooper Light BT', serif;">
+                    <span class="text-neutral-300 text-lg">07</span> Bringing Product and Engineering, along the journey
+                </h2>
+
+                <div class="mb-10">
+                    <p class="text-base leading-relaxed text-neutral-600" style="font-family: 'Neue Montreal', sans-serif;">
+                        Closely collaborating with my engineers and PMs, was crucial to the success of this piece of work. Being able to create spaces where other functions felt comfortable to pitch in ideas, and work towards our goal together.
+                    </p>
+                </div>
+
+                <!-- Three images — 3 columns on md+, stacked on mobile -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 w-[70%] mx-auto sm:w-full sm:mx-0 gap-4">
+                    <div class="rounded-2xl overflow-hidden border border-neutral-100">
+                        <img src="Frame 188719.png" alt="Two people reviewing ideas on the wall" class="w-full h-auto object-cover">
+                    </div>
+                    <div class="rounded-2xl overflow-hidden border border-neutral-100">
+                        <img src="Frame 188729 (1).png" alt="Slide from ideation workshop" class="w-full h-auto object-cover">
+                    </div>
+                    <div class="rounded-2xl overflow-hidden border border-neutral-100">
+                        <img src="Frame 188729.png" alt="My ideas worksheets from ideation session" class="w-full h-auto object-cover">
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Minimal Footer -->
+    <footer class="border-t border-neutral-100 py-8 px-6 mt-auto">
+        <div class="max-w-[90rem] mx-auto w-full flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-neutral-400" style="font-family: 'Neue Montreal', sans-serif;">
+            <div>© Product Design Case Study</div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-neutral-900 transition-colors">Next Project →</a>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+    <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.12.0/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyDIDwJAa9XZZTxB9HFbHVRiv4-ixSebtqE",
+    authDomain: "portfolio-april-19-2026.firebaseapp.com",
+    projectId: "portfolio-april-19-2026",
+    storageBucket: "portfolio-april-19-2026.firebasestorage.app",
+    messagingSenderId: "479320265653",
+    appId: "1:479320265653:web:66e4e512df387de392bffc",
+    measurementId: "G-GZLPGJX9QL"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+
+</body></html>
